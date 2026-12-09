@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">inavi.com</domain>
+        <domain includeSubdomains="true">cdn1.inavi.com</domain>
+        <domain includeSubdomains="true">img.inavi.com</domain>
+        <domain includeSubdomains="true">atlan.co.kr</domain>
+        <domain includeSubdomains="true">ofscdn.com</domain>
+        <domain includeSubdomains="true">img.atlan.co.kr</domain>
+    </domain-config>
+</network-security-config>

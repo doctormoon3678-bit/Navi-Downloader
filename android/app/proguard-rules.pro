@@ -1,0 +1,5 @@
+-keepattributes *Annotation*
+-keep class com.navidownloader.** { *; }
+-keep class okhttp3.** { *; }
+-dontwarn okhttp3.**
+-dontwarn javax.annotation.**
